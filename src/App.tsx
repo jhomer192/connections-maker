@@ -126,7 +126,7 @@ function HomeScreen({ onCreate, onExample }: { onCreate: () => void; onExample: 
         </ol>
       </div>
       <p className="text-[var(--text-dim)] text-xs mt-8">
-        Puzzles live entirely in the share link -- no accounts, no database, nothing tracked.
+        Puzzles live entirely in the share link -- no accounts, no database.
       </p>
     </div>
   )
